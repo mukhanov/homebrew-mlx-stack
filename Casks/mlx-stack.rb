@@ -1,10 +1,10 @@
 cask "mlx-stack" do
-  version "0.1.7"
-  sha256 "9882e68548dffa9474f1845d54248c74dc83b38a4eb46928519a17926cb60f8c"
+  version "0.2.0"
+  sha256 "151f03787007680223496cc374e206ba62b36f455a6adfb9d43f2c7e0eb74386"
 
   url "https://raw.githubusercontent.com/mukhanov/mlx-stack/v#{version}/releases/MLXStack-v#{version}.zip"
   name "MLX Stack"
-  desc "Native tray and desktop monitor for local MLX models"
+  desc "Native menu-bar app for local LLM and image models (MLX, llama.cpp, MFLUX)"
   homepage "https://github.com/mukhanov/mlx-stack"
 
   depends_on arch: :arm64
